@@ -15,7 +15,7 @@
 - **Any subscription.** VLESS, VMess, Trojan, Shadowsocks, Hysteria, TUIC, WireGuard and AmneziaWG links; Clash, sing-box and Xray JSON configs. Core: [Xray-core](https://github.com/XTLS/Xray-core), with [mihomo](https://github.com/MetaCubeX/mihomo) as a helper for protocols Xray does not support.
 - **Service protection.** Pick services (Claude, ChatGPT, Cursor, Figma, exchanges, Telegram or your own apps) and IT Connect lets them out only through a server in a country where they work. Wrong country or VPN down - the service stays offline, everything else keeps working.
 - **Leak check.** IP address, country as seen by the services, IPv6, DNS and time zone.
-- **Per-app servers** (Windows and Mac): up to five servers at once, e.g. Claude through a personal server and the rest through the main one.
+- **Per-app routing** (Windows and Mac): up to five servers at once, e.g. Claude through a personal server and the rest through the main one; any app, folder or site can also bypass the VPN. On Android, selected apps can bypass the VPN.
 - **Kill switch, fallback servers, TV pairing by QR code, portable Windows build.**
 
 ## Download
