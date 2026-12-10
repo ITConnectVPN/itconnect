@@ -40,7 +40,7 @@ IT Connect - VPN-клиент для компьютера, телефона и �
 | Устройство | Файл | Требования |
 |---|---|---|
 | **Windows** | [Установщик](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-Setup-windows-x64.exe) · [портативная версия](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-windows-x64-portable.zip) | Windows 10 и 11, 64 бита |
-| **Mac** | [Пакет .pkg на itconnect.app](https://itconnect.app/#mac) | macOS 13 и новее, Apple или Intel |
+| **Mac** | [Пакет .pkg](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-macos.pkg) | macOS 13 и новее, Apple или Intel |
 | **Android** | [APK для телефона](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-android-arm64.apk) | Android 8 и новее |
 | **Телевизор** | [Общий APK](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-android-universal.apk) | Android TV и Google TV |
 
