@@ -15,7 +15,7 @@
 
 ## Как проверить, что сборка наша
 
-- Скачивайте IT Connect только из [Releases](https://github.com/ITConnectVPN/itconnect/releases), с [itconnect.app](https://itconnect.app/), с `daichi.online` или из бота.
+- Скачивайте IT Connect только из [Releases](https://github.com/ITConnectVPN/itconnect/releases), с [itconnect.app](https://itconnect.app/) или из бота.
 - Сверьте SHA-256 файла с `SHA256SUMS.txt` в выпуске.
 - APK для Android подписан нашим ключом, отпечаток сертификата SHA-256:
   `7B:EC:C4:E4:D3:2A:94:42:56:52:B2:53:F3:E4:B9:EF:4F:ED:95:65:21:53:6D:92:31:90:97:2D:D6:35:71:16`
