@@ -16,9 +16,27 @@
 - **Any subscription.** VLESS, VMess, Trojan, Shadowsocks, Hysteria, TUIC, WireGuard and AmneziaWG links; Clash, sing-box and Xray JSON configs. Core: [Xray-core](https://github.com/XTLS/Xray-core), with [mihomo](https://github.com/MetaCubeX/mihomo) as a helper for protocols Xray does not support.
 - **Service protection.** Pick services (Claude, ChatGPT, Cursor, Figma, exchanges, Telegram or your own apps) and IT Connect lets them out only through a server in a country where they work. Wrong country or VPN down - the service stays offline, everything else keeps working. On Android, protection works while the VPN is on.
 - **Leak check.** IP address, country as seen by the services, IPv6, DNS and time zone.
-- **Per-app routing** (Windows and Mac): up to five servers at once, e.g. Claude through a personal server and the rest through the main one; any app, folder or site can also bypass the VPN. On Android, selected apps can bypass the VPN.
-- **"Russia direct" mode:** Russian sites go direct, everything else through the VPN.
-- **Kill switch, fallback servers, TV pairing by QR code, portable Windows build.**
+- **Split tunneling without editing configs.** Ready modes: everything through the VPN, Russian sites direct, or only the sites that don't open directly go through the VPN. Your own rules for sites, IP addresses and subnets, ports, programs (Windows and Mac) and TCP/UDP: through the VPN, direct or blocked; your rules win over the mode. On Android, either only selected apps use the VPN or all except selected. A LAN switch keeps printers and shared folders off the VPN.
+- **A separate server per program** (Windows and Mac): up to five servers at once, e.g. Claude Code through a personal server, Telegram through another one, a banking app bypassing the VPN.
+- **Kill switch, fallback servers (also per protected service), TV pairing by QR code, portable Windows build.**
+
+## Compared with other clients
+
+|  | IT Connect | Hiddify | Happ, v2rayN, v2RayTun | Kordon |
+|---|---|---|---|---|
+| Connects the VPN itself | ✅ | ✅ | ✅ | no ¹ |
+| Subscriptions and keys from any provider | ✅ | ✅ | ✅ | no |
+| Separate server per program, several at once | ✅ up to five | no | no | no |
+| Service goes online only via a suitable country | ✅ | check only ² | no | ✅ freezes the app |
+| Fallback server per service | ✅ | no | no | no |
+| Kill switch | ✅ | ✅ ² | depends on the app | selected apps only |
+| Leak check | ✅ | ✅ ² | not documented | partly |
+| TV | ✅ pairing by QR | ✅ | Happ: yes | no |
+| Platforms | Windows, Mac, Android, TV | Windows, Mac, Linux, Android, TV, iPhone | Happ: Windows, Mac, Linux, Android, TV, iPhone | Windows, Mac, Linux |
+| Source code | closed, builds checked on VirusTotal | open | v2rayN open; Happ, v2RayTun closed | closed |
+| Price | free | free | free, v2RayTun has paid features | from 149 RUB/month |
+
+<sub>¹ Kordon does not change your IP: it watches selected apps next to your VPN and freezes them if the VPN drops or the country changes. ² Hiddify 6.0, a pre-release as of December 2026. Based on public descriptions and release notes, December 2026. Spotted a mistake? [Open an issue](https://github.com/ITConnectVPN/itconnect/issues/new/choose).</sub>
 
 ## Download
 
