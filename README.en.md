@@ -22,9 +22,9 @@
 
 ## Compared with other clients
 
-|  | IT Connect | Hiddify | Happ, v2rayN, v2RayTun | Kordon |
+|  | IT Connect | Hiddify | Happ, v2rayN, v2RayTun | App guards ¹ |
 |---|---|---|---|---|
-| Connects the VPN itself | ✅ | ✅ | ✅ | no ¹ |
+| Connects the VPN itself | ✅ | ✅ | ✅ | no |
 | Subscriptions and keys from any provider | ✅ | ✅ | ✅ | no |
 | Separate server per program, several at once | ✅ up to five | no | no | no |
 | Service goes online only via a suitable country | ✅ | check only ² | no | ✅ freezes the app |
@@ -34,9 +34,9 @@
 | TV | ✅ pairing by QR | ✅ | Happ: yes | no |
 | Platforms | Windows, Mac, Android, TV | Windows, Mac, Linux, Android, TV, iPhone | Happ: Windows, Mac, Linux, Android, TV, iPhone | Windows, Mac, Linux |
 | Source code | closed, builds checked on VirusTotal | open | v2rayN open; Happ, v2RayTun closed | closed |
-| Price | free | free | free, v2RayTun has paid features | from 149 RUB/month |
+| Price | free | free | free, v2RayTun has paid features | paid |
 
-<sub>¹ Kordon does not change your IP: it watches selected apps next to your VPN and freezes them if the VPN drops or the country changes. ² Hiddify 6.0, a pre-release as of December 2026. Based on public descriptions and release notes, December 2026. Spotted a mistake? [Open an issue](https://github.com/ITConnectVPN/itconnect/issues/new/choose).</sub>
+<sub>¹ Apps that don't connect a VPN or change your IP themselves: they run next to your VPN, watch selected apps and stop them if the VPN drops or the country changes. ² Hiddify 6.0, a pre-release as of December 2026. Based on public descriptions and release notes, December 2026. Spotted a mistake? [Open an issue](https://github.com/ITConnectVPN/itconnect/issues/new/choose).</sub>
 
 ## Download
 
