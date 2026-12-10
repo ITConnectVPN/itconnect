@@ -25,7 +25,7 @@
 | Device | File | Requirements |
 |---|---|---|
 | Windows | [Installer](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-Setup-windows-x64.exe) · [portable](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-windows-x64-portable.zip) | Windows 10/11, 64-bit |
-| Mac | [.pkg](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-macos.pkg) | macOS 13+, Apple silicon or Intel |
+| Mac | [.pkg on itconnect.app](https://itconnect.app/#mac) | macOS 13+, Apple silicon or Intel |
 | Android | [APK](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-android-arm64.apk) | Android 8+ |
 | TV | [Universal APK](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-android-universal.apk) | Android TV, Google TV |
 
