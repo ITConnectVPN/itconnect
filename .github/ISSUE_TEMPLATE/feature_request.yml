@@ -1,0 +1,17 @@
+name: Предложение
+description: Чего не хватает в IT Connect
+labels: ["предложение"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Что хотелось бы
+      description: Опишите задачу, которую хотите решить, а не только кнопку
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Для какого устройства
+      multiple: true
+      options: [Windows, Mac, Android, Телевизор, iPhone]

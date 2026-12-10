@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Подписка, оплата, вопросы по сервису IT Connect
+    url: https://t.me/itconnect_app
+    about: Telegram-бот сервиса
+  - name: Сообщить об уязвимости
+    url: https://github.com/ITConnectVPN/itconnect/security/advisories/new
+    about: Закрыто, не в открытом issue

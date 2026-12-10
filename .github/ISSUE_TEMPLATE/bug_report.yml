@@ -1,0 +1,40 @@
+name: Ошибка
+description: Что-то работает не так, как должно
+labels: ["ошибка"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Не вставляйте ссылки подписок, ключи `vless://` и пароли: issue видят все.
+        Вопросы про подписку и оплату сервиса IT Connect - в бот [@itconnect_app](https://t.me/itconnect_app).
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Устройство
+      options: [Windows, Mac, Android, Телевизор, Яндекс Станция]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия IT Connect
+      description: Видна рядом с названием на главном экране, например 1.4.26
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Режим подключения
+      options: [TUN (весь компьютер), Системный прокси, Android VPN, Не знаю]
+  - type: textarea
+    id: what
+    attributes:
+      label: Что случилось
+      description: Что вы делали, что ожидали и что получилось
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Номер отчёта
+      description: Если отправляли «Настройки» → «Сообщить о проблеме», укажите номер вида R-20261210-abcdef
