@@ -1,42 +1,59 @@
 IT Connect включает компоненты с открытым исходным кодом. Каждый распространяется на условиях
-своей лицензии; ниже - что это, лицензия и где взять исходный код.
-IT Connect includes the open-source components listed below, each under its own license.
+своей лицензии; ниже - основные компоненты, их лицензии и где взять исходный код. Полный список
+библиотек с текстами лицензий есть в самой программе: «Настройки» → «Лицензии».
+IT Connect includes the open-source components listed below, each under its own license. The full
+list of libraries with license texts is available in the app: Settings → Licenses.
 
-Xray-core
+Xray-core 26.11.9
   Сетевое ядро / network core (Windows, macOS, Android)
   License: Mozilla Public License 2.0
-  Source: https://github.com/XTLS/Xray-core
+  Source: https://github.com/XTLS/Xray-core/tree/v26.11.9
 
 libXray
   Обвязка ядра для Android / Android bindings for Xray-core
   License: MIT
   Source: https://github.com/XTLS/libXray
 
-mihomo
+mihomo 1.19.34
   Помощник для протоколов, которых нет в Xray-core; работает отдельным процессом
   Helper for protocols not supported by Xray-core; runs as a separate process
   License: GNU General Public License v3.0
-  Source: https://github.com/MetaCubeX/mihomo (the exact version is listed in each release)
+  Source: https://github.com/MetaCubeX/mihomo/tree/v1.19.34
 
 russia-v2ray-rules-dat (geoip.dat, geosite.dat)
   Базы адресов и доменов для правил маршрутизации / routing rule databases
   License: GNU General Public License v3.0
   Source: https://github.com/runetfreedom/russia-v2ray-rules-dat
 
-Wintun
+Wintun 0.14.1
   Сетевой драйвер для режима TUN на Windows / TUN driver for Windows
   License: Wintun prebuilt binaries license (redistribution permitted)
   Source: https://www.wintun.net/
 
-Tailscale (package wf)
+tailscale/wf (с изменениями / modified)
   Правила Windows Filtering Platform / Windows Filtering Platform rules
   License: BSD 3-Clause
-  Source: https://github.com/tailscale/tailscale
+  Source: https://github.com/tailscale/wf
+
+Go standard library, golang.org/x/sys, go4.org/netipx
+  Служба Windows / Windows service
+  License: BSD 3-Clause
+  Source: https://go.dev/, https://github.com/golang/sys, https://github.com/go4org/netipx
+
+github.com/Microsoft/go-winio
+  Служба Windows / Windows service
+  License: MIT
+  Source: https://github.com/microsoft/go-winio
 
 Flutter
   Интерфейс программы / user interface framework
   License: BSD 3-Clause
   Source: https://github.com/flutter/flutter
+
+Inter
+  Шрифт интерфейса / UI font
+  License: SIL Open Font License 1.1
+  Source: https://github.com/rsms/inter
 
 flag-icons
   Флаги стран / country flags

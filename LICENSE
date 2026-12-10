@@ -5,8 +5,8 @@ IT Connect - бесплатная программа с закрытым исх�
 
 Можно:
 - скачивать IT Connect с https://github.com/ITConnectVPN/itconnect/releases, с
-  https://itconnect.app или из Telegram-бота @itconnect_app и пользоваться им бесплатно,
-  в том числе с подписками любых VPN-сервисов;
+  https://itconnect.app, с daichi.online или из Telegram-бота @itconnect_app и пользоваться
+  им бесплатно, в том числе с подписками любых VPN-сервисов;
 - делиться ссылкой на этот репозиторий или на официальный сайт.
 
 Нельзя без письменного разрешения правообладателя:
@@ -24,7 +24,7 @@ IT Connect предоставляется «как есть», без каких
 отвечает за то, как и для чего он её использует.
 
 Компоненты с открытым исходным кодом, которые входят в программу, распространяются на
-условиях своих лицензий - см. файл NOTICE.
+условиях своих лицензий - см. файл NOTICE. Ограничения выше на них не распространяются.
 
 ---
 
@@ -35,8 +35,8 @@ IT Connect is free, closed-source software.
 
 You may:
 - download IT Connect from https://github.com/ITConnectVPN/itconnect/releases,
-  https://itconnect.app or the Telegram bot @itconnect_app and use it free of charge,
-  including with subscriptions from any VPN provider;
+  https://itconnect.app, daichi.online or the Telegram bot @itconnect_app and use it free
+  of charge, including with subscriptions from any VPN provider;
 - share a link to this repository or the official website.
 
 Without written permission from the copyright holder you may not:
@@ -54,4 +54,4 @@ liable for any damage arising from the use of, or inability to use, the software
 responsible for how and for what purpose you use it.
 
 Open-source components included in the software are distributed under their own licenses -
-see the NOTICE file.
+see the NOTICE file. The restrictions above do not apply to them.
